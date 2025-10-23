@@ -1,0 +1,9 @@
+{
+  "namespace": "mrcoolguy",
+  "name": "AutoCorpsePieces",
+  "description": "Automatically fill the drawers with corpse pieces when starting a new run",
+  "version_number": "1.0.0",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2100"
+  ],
+}
